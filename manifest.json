@@ -2,5 +2,17 @@
     "manifest_version": 3,
     "name": "GaNaDa",
     "version": "1.0",
-    "action": { "default_popup": "popup.html"} 
+    "icons": {
+        "16": "icons/GaNaDa.png",
+        "32": "icons/GaNaDa.png",
+        "48": "icons/GaNaDa.png",
+        "128": "icons/GaNaDa.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icons/GaNaDa.png",
+            "32": "icons/GaNaDa.png"
+        }
+    }
 }
