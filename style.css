@@ -1,0 +1,95 @@
+/* styles */
+
+body {
+    min-width: 360px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #F7E4E2;
+    font-family: "Iosevka Charon", monospace;
+    font-weight: bold;
+    color: #BC888A;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* box around slider */
+.toggle-switch {
+    --w: 100px;     /* track width */
+    --h: 40px;      /* track height */
+    --gap: 4px;     /* space around the knob */
+    --knob: calc(var(--h) - 2 * var(--gap));
+
+    position: relative;
+    display: inline-block;
+    width: var(--w);
+    height: var(--h);
+    flex-shrink: 0;
+}
+
+.toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* hide default html checkbox */
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* track of the slider */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #BFC5DC;
+    transition: 0.3s;
+}
+
+/* circular knob inside slider */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: var(--knob);
+    width: var(--knob);
+    left: var(--gap);
+    bottom: var(--gap);
+    background-color: #7E88AD;
+    transition: 0.3s;
+}
+
+/* move knob to right when checked */
+input:checked + .slider:before {
+    transform: translateX(calc(var(--w) - var(--knob) - 2 * var(--gap)));
+}
+
+/* makes slider round */
+.slider.round {
+    border-radius: var(--h);
+}
+
+.slider.round:before {
+    border-radius: 100%;
+}
+
+.ooyoo {
+    display: flex;
+    align-items: center;
+    transform: translateY(-30px);
+}
+
+.ooyoo img {
+    width: 120px;
+    height: auto;
+}

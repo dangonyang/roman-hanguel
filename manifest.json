@@ -14,5 +14,6 @@
             "16": "icons/GaNaDa.png",
             "32": "icons/GaNaDa.png"
         }
-    }
+    },
+    "permissions": ["storage"]
 }
