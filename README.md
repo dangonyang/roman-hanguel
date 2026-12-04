@@ -1,5 +1,5 @@
 # Korean Keyboard (Romanization -> Hangul)
-I understand that this is bad practice since there is already a Korean keyboard, but I personally just don't like it. :)  
+This makes typing easier when I'm in a rush!
 
 **Purpose:** To convert English letters to Korean Hangul  
 **Use:** Chrome extension
